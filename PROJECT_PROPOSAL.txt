@@ -1,0 +1,28 @@
+FINAL PROJECT TITLE
+Crop Yield Prediction Using Machine Learning Algorithms
+
+PROJECT DOMAIN
+Machine Learning, Artificial Intelligence, Agriculture / Precision Agriculture
+
+PROBLEM STATEMENT
+Crop yield depends on crop type, climate, location, season and agricultural inputs. This project develops a machine-learning regression system that analyzes historical agricultural records to estimate yield and compares four regression algorithms.
+
+
+THREE OBJECTIVES
+1. Collect and preprocess public agricultural data containing crop, state, season, year, rainfall, area, fertilizer and pesticide information.
+2. Implement and compare Decision Tree Regressor, Random Forest Regressor, KNN Regressor and Support Vector Regression using R2, MAE and RMSE.
+3. Develop a Streamlit application that accepts agricultural inputs and displays an estimated yield and model evaluation results.
+
+DATASET NAME AND SOURCE
+Indian Crop Yield Dataset
+Source: https://github.com/atharv-sh/crop_yeild_dataset
+Direct CSV: https://raw.githubusercontent.com/atharv-sh/crop_yeild_dataset/main/crop_yield.csv
+
+ALGORITHMS
+Decision Tree Regressor; Random Forest Regressor; KNN Regressor; Support Vector Regression (SVR)
+
+TOOLS AND TECHNOLOGIES
+Python, Pandas, NumPy, Scikit-learn, Matplotlib, Streamlit, Git/GitHub, VS Code or Google Colab
+
+EXPECTED OUTCOME
+A trained regression model selected after comparing four algorithms, an interactive web application for yield estimation, a model comparison table and chart, and documented evaluation metrics.
