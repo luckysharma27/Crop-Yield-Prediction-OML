@@ -1,0 +1,15 @@
+{
+  "best_model": "Decision Tree",
+  "features": [
+    "Crop",
+    "Crop_Year",
+    "Season",
+    "State",
+    "Area",
+    "Annual_Rainfall",
+    "Fertilizer",
+    "Pesticide"
+  ],
+  "target": "Yield",
+  "target_unit_note": "Dataset yield unit is dataset-defined; verify source metadata before interpreting."
+}
